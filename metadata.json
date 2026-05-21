@@ -1,0 +1,6 @@
+{
+  "name": "Pathely",
+  "description": "Futuristic AI-powered career guidance platform for discovering matching careers, degrees, and future opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
