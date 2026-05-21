@@ -1,33 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Outfit", sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
   
-  --color-brand-primary: #211e19;
-  --color-brand-accent: #a3725a;
-  --color-bg-light: #FFFCE0;
-  --color-bg-paper: #FFFEEA;
+  --color-brand-primary: #2d1a1c;
+  --color-brand-accent: #a61c33;
+  --color-bg-light: #f4efe4;
+  --color-bg-paper: #faf7f0;
   
-  /* Warm Beige/Buttercream overrides for Tailwind Gray scales so every page instantly becomes cozy buttercream yellow */
-  --color-gray-50: #FFFDF0;    /* Softer light cream */
-  --color-gray-100: #FFF9D0;   /* Light buttercream */
-  --color-gray-200: #F9F3CE;   /* Soft warm pastel gold/yellow border */
-  --color-gray-300: #cabda2;   /* Muted warm beige-gold */
-  --color-gray-400: #a39580;   /* Muted clay/grey-brown */
-  --color-gray-500: #877a68;   /* Muted taupe */
-  --color-gray-600: #6c6152;   /* Deep camel walnut */
-  --color-gray-700: #524a3f;   /* Warm espresso grey */
-  --color-gray-800: #38322a;   /* Deep charcoal-brown */
-  --color-gray-900: #211e19;   /* Sleek stone warm black */
+  /* Cozy Warm Beige & Earthy Ruby-Clay scales to replace the previous grey/lavender scales */
+  --color-gray-50: #fcfaf5;    /* Softest custard cream */
+  --color-gray-100: #f7f3e8;   /* Light linen beige */
+  --color-gray-200: #ebdfcc;   /* Solid vintage warm sand border */
+  --color-gray-300: #d4bfb1;   /* Warm sandy terracotta */
+  --color-gray-400: #aa938c;   /* Slate rose-clay */
+  --color-gray-500: #8a716c;   /* Earthy warm taupe */
+  --color-gray-600: #6f5551;   /* Deep warm mahogany shadow */
+  --color-gray-700: #553c39;   /* Warm espresso clay */
+  --color-gray-800: #3d2624;   /* Deep burgundy black */
+  --color-gray-900: #2d1a1c;   /* Pure rich obsidian-ruby, classic warm black */
 }
 
 @layer base {
   body {
     @apply bg-bg-light text-brand-primary font-sans antialiased;
-    background: radial-gradient(circle at 50% 0%, rgba(163, 114, 90, 0.08) 0%, transparent 50%),
-                #FFFCE0;
+    background: radial-gradient(circle at 50% 0%, rgba(166, 28, 51, 0.06) 0%, transparent 50%),
+                #f4efe4;
     min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-brand-accent font-display;
   }
 }
 
